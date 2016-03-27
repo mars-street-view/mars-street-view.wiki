@@ -5,13 +5,13 @@ We will have many “feature” branches from the development branch, each of wh
 
 Finally, each individual member will have their own branch off a feature branch, in which they will actually write code and make commits.
 
-`master----------------------------------------------------------------------------merge-------`
-       `\                                                                          /`
-`--development----------------------------------------------------------merge---------`
-	      `\                                                        /   \`
-    	       `--feature1---------------------merge-----------------merge   --feature2-- `
-		          `\                   / \                   /   `
-		           `--person1feature1--   --person2feature1--`
+```master----------------------------------------------------------------------------merge-------
+       \                                                                          /
+--development----------------------------------------------------------merge---------
+	      \                                                        /   \
+    	       --feature1---------------------merge-----------------merge   --feature2-- 
+		          \                   / \                   /   
+		           --person1feature1--   --person2feature1--```
 
 To begin the project, each team member should clone the repository from github into their project directory:  
 `$ git clone https://github.com/mars-street-view/mars-street-view.git .`
