@@ -43,15 +43,15 @@ We will make pull requests from the development branch to the master branch only
 
 ### Standard rules:
 - Everyone should stay always stay up to date with the development branch.
-    -Pull from development immediately when a feature branch is merged into the development branch.
-    -`$ git pull origin development`
+    - Pull from development immediately when a feature branch is merged into the development branch.
+    - `$ git pull origin development`
 - Everyone working on individual branches off of a feature branch should stay up to date with that feature branch.
-    -Pull from that feature branch immediately when an individual branch is merged into that development branch.
-    -`$ git pull origin branch2`
+    - Pull from that feature branch immediately when an individual branch is merged into that development branch.
+    - `$ git pull origin branch2`
 - Tasks should be divided into isolated parts, so that no two team members are working on the same file at the same time.
 - If team members are correctly all working on different files at the same time, pulls from development to the current branch should never cause cause merge conflicts.
 - No team member may merge their own commits. Other team members review and merge the commits of their teammates, for code review and assessment.
--Team members should always communicate to the whole team whenever they make a pull request so that someone can review and merge that pull request.
--Team members should always communicate to the whole team whenever they merge a pull request, so everyone can pull the update from development or a branch they are working off.
--Team members should rarely if ever make commits directly to feature branches.
--Team members should never make commits directly to the development branch.
+- Team members should always communicate to the whole team whenever they make a pull request so that someone can review and merge that pull request.
+- Team members should always communicate to the whole team whenever they merge a pull request, so everyone can pull the update from development or a branch they are working off.
+- Team members should rarely if ever make commits directly to feature branches.
+- Team members should never make commits directly to the development branch.
