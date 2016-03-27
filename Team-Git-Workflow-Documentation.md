@@ -1,10 +1,11 @@
-### Workflow Overview
+##### Workflow Overview
 Our git workflow will be centered around a master branch from which we will deploy our project, and a development branch where we will merge stable, working code.
 
 We will have many “feature” branches from the development branch, each of which represents an isolated, independent aspect of our project.
 
 Finally, each individual member will have their own branch off a feature branch, in which they will actually write code and make commits.
 
+##### Illustration  
 ```
 master--------------------------------------------------------------------------------merge---------
        \                                                                              /
@@ -15,18 +16,22 @@ master--------------------------------------------------------------------------
 		                           --person1feature1--       --person2feature1--
 ```
 
+##### Starting Out  
 To begin the project, each team member should clone the repository from github into their project directory:  
 `$ git clone https://github.com/mars-street-view/mars-street-view.git .`
 
+##### Creating a New Feature
 To start a new feature branch, any team-member should first communicate this to the team. Then they will check out the development branch and make sure they have the latest commits:  
-    $ git checkout development
-    $ git pull origin development
+`$ git checkout development`
+`$ git pull origin development`
 Then they will check out a new branch with the feature name:  
-    $ git checkout -b feature1
+`$ git checkout -b feature1`
 
+##### Working on a New Feature
 To begin work on a new feature, a team member will immediately create a branch off of that feature branch with their own name.  
 `$ git checkout -b person1-feature1`
 
+##### Working on an Existing Feature
 When another team-member begins work on an existing feature, they should first check out that feature, and make sure they have the latest commits from the feature branch and the development branch:  
 `$ git checkout feature1`  
 `$ git pull origin feature1`  
@@ -35,6 +40,7 @@ The team member will immediately create their own branch off of that feature bra
 `$ git checkout -b person2feature1`  
 This will allow collaborative commits to the same feature, organized by team member for reference later.
 
+##### Merging Work
 Once a team member has the code on their own branch tested, stable and operating, they will push to their branch in github:  
 `$ git push origin person2feature1`  
 Then create a pull request on github to the feature branch.
@@ -43,7 +49,9 @@ We will make pull requests from feature branches to the development branch only 
 
 We will make pull requests from the development branch to the master branch only when the development branch contains minimum viable product features or a major, thoroughly tested, stable update.
 
-### Standard rules:
+##### Standard rules:
+- Work should be commited frequently in small, discrete chunks.
+- Team members should write descriptive and helpful commit messages explaining what was changed.
 - Everyone should stay always stay up to date with the development branch.
     - Pull from development immediately when a feature branch is merged into the development branch.
     - `$ git pull origin development`
