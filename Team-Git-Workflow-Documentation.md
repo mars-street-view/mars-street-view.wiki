@@ -5,23 +5,24 @@ We will have many “feature” branches from the development branch, each of wh
 
 Finally, each individual member will have their own branch off a feature branch, in which they will actually write code and make commits.
 
-```master----------------------------------------------------------------------------merge-------
-       \                                                                          /
---development----------------------------------------------------------merge---------
-	      \                                                        /   \
-    	       --feature1---------------------merge-----------------merge   --feature2-- 
-		          \                   / \                   /   
-		           --person1feature1--   --person2feature1--
+```
+master--------------------------------------------------------------------------------merge---------
+       \                                                                              /
+        --development--------------------------------------------------------------merge------------
+	                  \                                                            /   \
+    	               --feature1---------------------merge---------------------merge   --feature2--
+		                          \                   /     \                   /
+		                           --person1feature1--       --person2feature1--
 ```
 
 To begin the project, each team member should clone the repository from github into their project directory:  
 `$ git clone https://github.com/mars-street-view/mars-street-view.git .`
 
 To start a new feature branch, any team-member should first communicate this to the team. Then they will check out the development branch and make sure they have the latest commits:  
-    `$ git checkout development`  
-    `$ git pull origin development`  
+    $ git checkout development
+    $ git pull origin development
 Then they will check out a new branch with the feature name:  
-    `$ git checkout -b feature1`
+    $ git checkout -b feature1
 
 To begin work on a new feature, a team member will immediately create a branch off of that feature branch with their own name.  
 `$ git checkout -b person1-feature1`
